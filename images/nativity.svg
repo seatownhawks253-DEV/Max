@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <radialGradient id="babyGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff8dc" stop-opacity="1"/>
+      <stop offset=".35" stop-color="#ffe08a" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#ffe08a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".3" stop-color="#fff0b8" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#f3c45a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3c4" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#fff3c4" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <!-- distant town of Bethlehem -->
+  <g fill="#1a2b4c" opacity=".85">
+    <path d="M0 392 V352 H22 V336 H40 V352 H58 V344 Q70 326 82 344 V392 Z"/>
+    <path d="M500 392 V346 H520 V330 H536 Q548 312 560 330 V346 H578 V338 H600 V392 Z"/>
+  </g>
+
+  <!-- beam of light from the star -->
+  <polygon points="300,52 284,330 316,330" fill="url(#beam)"/>
+
+  <!-- Star of Bethlehem -->
+  <circle cx="300" cy="50" r="46" fill="url(#starGlow)"/>
+  <path d="M300 6 L307 43 L344 50 L307 57 L300 100 L293 57 L256 50 L293 43 Z" fill="#fff6d6"/>
+  <path d="M300 30 L304 46 L320 50 L304 54 L300 70 L296 54 L280 50 L296 46 Z" fill="#ffffff" transform="rotate(45 300 50)"/>
+
+  <!-- stable -->
+  <g fill="#0d1a33">
+    <rect x="128" y="204" width="14" height="190"/>
+    <rect x="458" y="204" width="14" height="190"/>
+    <polygon points="96,214 300,118 504,214 492,228 300,138 108,228"/>
+    <rect x="292" y="132" width="16" height="24"/>
+  </g>
+  <!-- thatch lines -->
+  <g stroke="#26395e" stroke-width="2" opacity=".8">
+    <line x1="150" y1="196" x2="160" y2="212"/>
+    <line x1="200" y1="172" x2="210" y2="190"/>
+    <line x1="250" y1="150" x2="258" y2="166"/>
+    <line x1="350" y1="150" x2="342" y2="166"/>
+    <line x1="400" y1="172" x2="390" y2="190"/>
+    <line x1="450" y1="196" x2="440" y2="212"/>
+  </g>
+
+  <!-- glow around the manger -->
+  <ellipse cx="300" cy="336" rx="110" ry="70" fill="url(#babyGlow)"/>
+
+  <!-- ground -->
+  <path d="M0 392 Q300 372 600 392 V420 H0 Z" fill="#0b1730"/>
+
+  <!-- Mary (kneeling, facing the manger) -->
+  <g fill="#0b1730">
+    <circle cx="226" cy="290" r="11"/>
+    <path d="M210 296 Q210 274 228 274 Q244 276 242 296 L246 316 Q262 322 270 332 L262 338 Q250 330 242 330 Q246 360 264 390 L186 390 Q194 350 204 320 Z"/>
+  </g>
+
+  <!-- manger with baby Jesus -->
+  <g>
+    <path d="M262 340 L338 340 L326 364 L274 364 Z" fill="#0b1730"/>
+    <path d="M272 364 L284 390 M328 364 L316 390" stroke="#0b1730" stroke-width="6" stroke-linecap="round"/>
+    <g stroke="#e9c46a" stroke-width="2" stroke-linecap="round">
+      <line x1="266" y1="340" x2="258" y2="332"/>
+      <line x1="334" y1="340" x2="342" y2="331"/>
+      <line x1="276" y1="340" x2="272" y2="330"/>
+      <line x1="324" y1="340" x2="330" y2="330"/>
+    </g>
+    <ellipse cx="302" cy="334" rx="22" ry="9" fill="#fff4d0"/>
+    <circle cx="282" cy="331" r="7" fill="#fff4d0"/>
+    <circle cx="282" cy="331" r="12" fill="none" stroke="#ffe08a" stroke-width="1.5" opacity=".9"/>
+  </g>
+
+  <!-- Joseph (standing with staff) -->
+  <g fill="#0b1730">
+    <circle cx="378" cy="252" r="12"/>
+    <path d="M362 258 Q378 246 394 260 L400 300 Q406 346 412 390 L348 390 Q354 340 360 300 Z"/>
+    <path d="M396 282 Q412 286 422 292" stroke="#0b1730" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <path d="M424 390 L424 240 Q424 222 410 228" stroke="#0b1730" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- lamb -->
+  <g fill="#0b1730">
+    <ellipse cx="164" cy="368" rx="26" ry="15"/>
+    <ellipse cx="138" cy="360" rx="9" ry="7"/>
+    <rect x="148" y="376" width="5" height="16"/>
+    <rect x="174" y="376" width="5" height="16"/>
+  </g>
+
+  <!-- second lamb -->
+  <g fill="#0b1730">
+    <ellipse cx="478" cy="372" rx="22" ry="13"/>
+    <ellipse cx="500" cy="365" rx="8" ry="6"/>
+    <rect x="466" y="380" width="5" height="12"/>
+    <rect x="486" y="380" width="5" height="12"/>
+  </g>
+</svg>

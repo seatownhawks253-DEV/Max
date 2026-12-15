@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">
+  <defs>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#155c36"/>
+      <stop offset=".45" stop-color="#2b8f55"/>
+      <stop offset="1" stop-color="#0f4a2a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff8d2"/>
+      <stop offset=".35" stop-color="#ffd75e" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#ffd75e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="red" cx="35%" cy="35%" r="65%">
+      <stop offset="0" stop-color="#ff8a8a"/>
+      <stop offset=".5" stop-color="#d7263d"/>
+      <stop offset="1" stop-color="#7d0f1f"/>
+    </radialGradient>
+    <radialGradient id="gold" cx="35%" cy="35%" r="65%">
+      <stop offset="0" stop-color="#fff2b8"/>
+      <stop offset=".5" stop-color="#e2b13c"/>
+      <stop offset="1" stop-color="#8a6212"/>
+    </radialGradient>
+    <radialGradient id="silver" cx="35%" cy="35%" r="65%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".6" stop-color="#d9e4ef"/>
+      <stop offset="1" stop-color="#8ea3b8"/>
+    </radialGradient>
+  </defs>
+
+  <!-- snow mound + trunk -->
+  <ellipse cx="100" cy="286" rx="78" ry="11" fill="#ffffff" opacity=".95"/>
+  <rect x="88" y="246" width="24" height="40" rx="3" fill="#6b3f1f"/>
+  <!-- gifts -->
+  <rect x="44" y="262" width="30" height="24" rx="2" fill="#c8102e"/>
+  <rect x="56" y="262" width="6" height="24" fill="#f3d27a"/>
+  <rect x="44" y="270" width="30" height="5" fill="#f3d27a"/>
+  <rect x="124" y="268" width="26" height="18" rx="2" fill="#f5f5f5"/>
+  <rect x="134" y="268" width="6" height="18" fill="#1f7a4a"/>
+
+  <!-- tiers -->
+  <path d="M100 118 L182 252 Q100 268 18 252 Z" fill="url(#leaf)"/>
+  <path d="M100 78 L162 190 Q100 204 38 190 Z" fill="url(#leaf)"/>
+  <path d="M100 36 L140 128 Q100 140 60 128 Z" fill="url(#leaf)"/>
+
+  <!-- snow on branches -->
+  <path d="M18 252 Q100 268 182 252 Q176 244 166 249 Q150 256 134 250 Q118 258 100 251 Q82 258 66 250 Q50 256 34 249 Q24 244 18 252 Z" fill="#ffffff" opacity=".9"/>
+  <path d="M38 190 Q100 204 162 190 Q156 183 148 187 Q132 194 118 188 Q100 195 82 188 Q68 194 52 187 Q44 183 38 190 Z" fill="#ffffff" opacity=".9"/>
+  <path d="M60 128 Q100 140 140 128 Q135 122 128 126 Q114 132 100 126 Q86 132 72 126 Q65 122 60 128 Z" fill="#ffffff" opacity=".9"/>
+
+  <!-- garlands -->
+  <g fill="none" stroke="#f3d27a" stroke-width="2.6" stroke-linecap="round">
+    <path d="M74 104 Q100 120 128 98"/>
+    <path d="M52 168 Q100 196 150 156"/>
+    <path d="M36 232 Q100 262 166 218"/>
+  </g>
+
+  <!-- ornaments -->
+  <circle cx="88" cy="94" r="6" fill="url(#red)"/>
+  <circle cx="115" cy="114" r="6" fill="url(#gold)"/>
+  <circle cx="78" cy="148" r="7" fill="url(#gold)"/>
+  <circle cx="120" cy="146" r="7" fill="url(#red)"/>
+  <circle cx="100" cy="170" r="6" fill="url(#silver)"/>
+  <circle cx="62" cy="180" r="6" fill="url(#red)"/>
+  <circle cx="142" cy="178" r="6" fill="url(#silver)"/>
+  <circle cx="66" cy="214" r="8" fill="url(#red)"/>
+  <circle cx="102" cy="224" r="8" fill="url(#gold)"/>
+  <circle cx="138" cy="208" r="8" fill="url(#silver)"/>
+  <circle cx="44" cy="240" r="7" fill="url(#gold)"/>
+  <circle cx="160" cy="240" r="7" fill="url(#red)"/>
+
+  <!-- small lights -->
+  <g>
+    <circle cx="96" cy="66" r="2.6" fill="#fff6b0"/>
+    <circle cx="106" cy="84" r="2.6" fill="#9be7ff"/>
+    <circle cx="80" cy="118" r="2.6" fill="#ffb3c1"/>
+    <circle cx="96" cy="136" r="2.6" fill="#fff6b0"/>
+    <circle cx="136" cy="164" r="2.6" fill="#9be7ff"/>
+    <circle cx="58" cy="198" r="2.6" fill="#fff6b0"/>
+    <circle cx="86" cy="196" r="2.6" fill="#ffb3c1"/>
+    <circle cx="122" cy="232" r="2.6" fill="#fff6b0"/>
+    <circle cx="84" cy="238" r="2.6" fill="#9be7ff"/>
+    <circle cx="150" cy="222" r="2.6" fill="#ffb3c1"/>
+  </g>
+
+  <!-- star -->
+  <circle cx="100" cy="30" r="28" fill="url(#glow)"/>
+  <polygon points="100,14 104.1,24.3 115.2,25.1 106.7,32.2 109.4,42.9 100,37 90.6,42.9 93.3,32.2 84.8,25.1 95.9,24.3" fill="#f7c948" stroke="#fff3c4" stroke-width="1.2" stroke-linejoin="round"/>
+</svg>
